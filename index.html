@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en" class="dark"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxMTY0NjM5NDM5NzIwNzY4NzUwMyIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiI1OWU2NjY2Mjg0NTVkMGM3Y2Q4NzY2ODYzN2IwYzdmMS1pbmRleC5odG1sLTkyMCJ9LCJleHAiOjE3OTU3MjAwNDYsImlhdCI6MTc5NTcxNjQ0NiwiYWxnIjoiUlMyNTYifQ.a7wiC-VoyTzl8SSnatAUqqTX3Pk67kuET9sXmiMPgLvZPJ2zR6Bgvcv7npmR2QzFWZfQyRZxzF6A-Sqgh9Sld3bkxNzOvS1b-xc6J2esQAZ647nKfi064JeBI1jqdyWzkmoiqZw0ElOFRfpF8svoD8fM8E_fowxYtFXI7iXEq-wz-n5SRAY8PR4EFYSkDoiVNVp1NSISBc2865EG9S1jW80Ol6m4_fxjStl-Her47Y4PIho_z39kb7ddXxd4YBIh_VQmGVsPrLqm51-D6-fzqp87gosAoKkDKC_T6Iqw4ajX6k0Fa4DTSbUuZPnaBaBIPwNzrRf-M9ufiPiuMOeZBg","59e666628455d0c7cd87668637b0c7f1-index.html-920")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#0a1128">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Shankar Sheets - Premium Offline-First Spreadsheet &amp; Chrome Installable PWA">
+  <title>Shankar Sheets — Pro Spreadsheet</title>
+
+  <!-- Dynamic Manifest & Icons Injection for Single-File + GitHub Pages Compatibility -->
+  <link id="dynamic-manifest" rel="manifest" href="./manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- TOP HEADER -->
+    <header class="top-header">
+      <div class="brand-group">
+        <div class="logo-badge" title="Shankar Sheets">S</div>
+        <div class="workbook-title-wrap">
+          <div class="workbook-title-row">
+            <select id="workbook-select" aria-label="Select Workbook"><option value="wb_1795716447729">My Business Ledger</option></select>
+            <button class="tool-btn" id="btn-workbook-menu" title="Manage Workbooks">⚙️</button>
+          </div>
+          <div class="status-pill">
+            <span class="status-dot" id="network-dot"></span>
+            <span id="save-status-text">Saved offline</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="btn btn-green" id="btn-install-pwa" title="Install Shankar Sheets App">
+          <span>📲</span><span>Install</span>
+        </button>
+        <button class="btn" id="btn-open-templates" title="Ready-made Templates">
+          <span>📋</span><span class="hide-mobile">Templates</span>
+        </button>
+        <button class="btn btn-gold" id="btn-open-backup" title="Backup, Export &amp; GitHub PWA Files">
+          <span>💾</span><span class="hide-mobile">Backup / Export</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- FORMATTING & ACTION TOOLBAR -->
+    <div class="toolbar" role="toolbar" aria-label="Spreadsheet Formatting Toolbar">
+      <button class="tool-btn" id="btn-undo" title="Undo (Ctrl+Z)" disabled="">↩️</button>
+      <button class="tool-btn" id="btn-redo" title="Redo (Ctrl+Y)" disabled="">↪️</button>
+      <div class="tool-divider"></div>
+
+      <button class="tool-btn" id="btn-cut" title="Cut">✂️</button>
+      <button class="tool-btn" id="btn-copy" title="Copy">📄</button>
+      <button class="tool-btn" id="btn-paste" title="Paste">📋</button>
+      <div class="tool-divider"></div>
+
+      <button class="tool-btn active" id="btn-bold" title="Bold"><b>B</b></button>
+      <button class="tool-btn" id="btn-italic" title="Italic"><i>I</i></button>
+
+      <div class="color-picker-wrap" title="Text Color">
+        <span style="font-weight:700; color:var(--accent-gold); border-bottom:2px solid var(--accent-gold); line-height:1;">A</span>
+        <input type="color" id="input-text-color" value="#f1f5f9">
+      </div>
+
+      <div class="color-picker-wrap" title="Cell Fill Color">
+        <span>🎨</span>
+        <input type="color" id="input-bg-color" value="#0d1631">
+      </div>
+      <button class="tool-btn" id="btn-clear-color" title="Reset Cell Colors">🧹</button>
+
+      <div class="tool-divider"></div>
+
+      <button class="tool-btn" id="btn-align-left" title="Align Left">⬅️</button>
+      <button class="tool-btn active" id="btn-align-center" title="Align Center">↔️</button>
+      <button class="tool-btn" id="btn-align-right" title="Align Right">➡️</button>
+
+      <div class="tool-divider"></div>
+
+      <select class="tool-select" id="select-number-format" title="Number Format">
+        <option value="general">General</option>
+        <option value="number">Number (1,234.00)</option>
+        <option value="currency">Currency (₹)</option>
+        <option value="percent">Percent (%)</option>
+        <option value="date">Date (DD/MM/YYYY)</option>
+      </select>
+
+      <div class="tool-divider"></div>
+
+      <button class="tool-btn" id="btn-add-row" title="Insert Row Below">+Row</button>
+      <button class="tool-btn" id="btn-del-row" title="Delete Selected Row">-Row</button>
+      <button class="tool-btn" id="btn-add-col" title="Insert Column Right">+Col</button>
+      <button class="tool-btn" id="btn-del-col" title="Delete Selected Column">-Col</button>
+
+      <div class="tool-divider"></div>
+
+      <button class="tool-btn active" id="btn-freeze-toggle" title="Freeze Top Row &amp; First Column">❄️ Freeze</button>
+      <button class="tool-btn" id="btn-find-replace" title="Find &amp; Replace">🔍</button>
+    </div>
+
+    <!-- FORMULA BAR -->
+    <div class="formula-bar">
+      <div class="cell-address-box" id="active-cell-label">A1</div>
+      <div class="fx-badge" id="btn-formula-help" title="Insert Formula">fx</div>
+      <input type="text" id="formula-input" placeholder="Enter value or formula (e.g. =SUM(B2:B10), =IF(C2&gt;100,&quot;High&quot;,&quot;OK&quot;))" autocomplete="off" spellcheck="false">
+    </div>
+
+    <!-- MAIN SPREADSHEET GRID -->
+    <div class="grid-viewport" id="grid-viewport">
+      <table class="sheet-table" id="sheet-table">
+        <thead id="sheet-thead"><tr><th class="corner-header" id="corner-select-all" title="Select All"></th>
+            <th class="col-header active-header" data-col="0" style="width:130px; min-width:130px;">
+              A
+              <div class="col-resizer" data-resize-col="0"></div>
+            </th>
+            <th class="col-header " data-col="1" style="width:120px; min-width:120px;">
+              B
+              <div class="col-resizer" data-resize-col="1"></div>
+            </th>
+            <th class="col-header " data-col="2" style="width:120px; min-width:120px;">
+              C
+              <div class="col-resizer" data-resize-col="2"></div>
+            </th>
+            <th class="col-header " data-col="3" style="width:120px; min-width:120px;">
+              D
+              <div class="col-resizer" data-resize-col="3"></div>
+            </th>
+            <th class="col-header " data-col="4" style="width:120px; min-width:120px;">
+              E
+              <div class="col-resizer" data-resize-col="4"></div>
+            </th>
+            <th class="col-header " data-col="5" style="width:105px; min-width:105px;">
+              F
+              <div class="col-resizer" data-resize-col="5"></div>
+            </th>
+            <th class="col-header " data-col="6" style="width:105px; min-width:105px;">
+              G
+              <div class="col-resizer" data-resize-col="6"></div>
+            </th>
+            <th class="col-header " data-col="7" style="width:105px; min-width:105px;">
+              H
+              <div class="col-resizer" data-resize-col="7"></div>
+            </th>
+            <th class="col-header " data-col="8" style="width:105px; min-width:105px;">
+              I
+              <div class="col-resizer" data-resize-col="8"></div>
+            </th>
+            <th class="col-header " data-col="9" style="width:105px; min-width:105px;">
+              J
+              <div class="col-resizer" data-resize-col="9"></div>
+            </th>
+            <th class="col-header " data-col="10" style="width:105px; min-width:105px;">
+              K
+              <div class="col-resizer" data-resize-col="10"></div>
+            </th>
+            <th class="col-header " data-col="11" style="width:105px; min-width:105px;">
+              L
+              <div class="col-resizer" data-resize-col="11"></div>
+            </th></tr></thead>
+        <tbody id="sheet-tbody"><tr class="frozen-row" style="height: 32px;"><th class="row-header active-header" data-row="0">1<div class="row-resizer" data-resize-row="0"></div></th><td class="grid-cell selected active-cell" data-row="0" data-col="0" data-key="A1" style="font-weight: 700; text-align: center; color: rgb(6, 11, 25); background-color: rgb(212, 175, 55);">Date</td><td class="grid-cell" data-row="0" data-col="1" data-key="B1" style="font-weight: 700; text-align: center; color: rgb(6, 11, 25); background-color: rgb(212, 175, 55);">Category</td><td class="grid-cell" data-row="0" data-col="2" data-key="C1" style="font-weight: 700; text-align: center; color: rgb(6, 11, 25); background-color: rgb(212, 175, 55);">Description</td><td class="grid-cell" data-row="0" data-col="3" data-key="D1" style="font-weight: 700; text-align: center; color: rgb(6, 11, 25); background-color: rgb(212, 175, 55);">Payment Mode</td><td class="grid-cell" data-row="0" data-col="4" data-key="E1" style="font-weight: 700; text-align: center; color: rgb(6, 11, 25); background-color: rgb(212, 175, 55);">Amount</td><td class="grid-cell" data-row="0" data-col="5" data-key="F1"></td><td class="grid-cell" data-row="0" data-col="6" data-key="G1"></td><td class="grid-cell" data-row="0" data-col="7" data-key="H1"></td><td class="grid-cell" data-row="0" data-col="8" data-key="I1"></td><td class="grid-cell" data-row="0" data-col="9" data-key="J1"></td><td class="grid-cell" data-row="0" data-col="10" data-key="K1"></td><td class="grid-cell" data-row="0" data-col="11" data-key="L1"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="1">2<div class="row-resizer" data-resize-row="1"></div></th><td class="grid-cell" data-row="1" data-col="0" data-key="A2" style="text-align: left; color: rgb(241, 245, 249);">26/11/2026</td><td class="grid-cell" data-row="1" data-col="1" data-key="B2" style="text-align: center; color: rgb(241, 245, 249);">Groceries</td><td class="grid-cell" data-row="1" data-col="2" data-key="C2" style="text-align: center; color: rgb(241, 245, 249);">Fresh vegetables &amp; milk</td><td class="grid-cell" data-row="1" data-col="3" data-key="D2" style="text-align: center; color: rgb(241, 245, 249);">UPI</td><td class="grid-cell" data-row="1" data-col="4" data-key="E2" style="text-align: right; color: rgb(241, 245, 249);">₹480.00</td><td class="grid-cell" data-row="1" data-col="5" data-key="F2"></td><td class="grid-cell" data-row="1" data-col="6" data-key="G2"></td><td class="grid-cell" data-row="1" data-col="7" data-key="H2"></td><td class="grid-cell" data-row="1" data-col="8" data-key="I2"></td><td class="grid-cell" data-row="1" data-col="9" data-key="J2"></td><td class="grid-cell" data-row="1" data-col="10" data-key="K2"></td><td class="grid-cell" data-row="1" data-col="11" data-key="L2"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="2">3<div class="row-resizer" data-resize-row="2"></div></th><td class="grid-cell" data-row="2" data-col="0" data-key="A3" style="text-align: left; color: rgb(241, 245, 249);">26/11/2026</td><td class="grid-cell" data-row="2" data-col="1" data-key="B3" style="text-align: center; color: rgb(241, 245, 249);">Transport</td><td class="grid-cell" data-row="2" data-col="2" data-key="C3" style="text-align: center; color: rgb(241, 245, 249);">Auto &amp; fuel</td><td class="grid-cell" data-row="2" data-col="3" data-key="D3" style="text-align: center; color: rgb(241, 245, 249);">Cash</td><td class="grid-cell" data-row="2" data-col="4" data-key="E3" style="text-align: right; color: rgb(241, 245, 249);">₹250.00</td><td class="grid-cell" data-row="2" data-col="5" data-key="F3"></td><td class="grid-cell" data-row="2" data-col="6" data-key="G3"></td><td class="grid-cell" data-row="2" data-col="7" data-key="H3"></td><td class="grid-cell" data-row="2" data-col="8" data-key="I3"></td><td class="grid-cell" data-row="2" data-col="9" data-key="J3"></td><td class="grid-cell" data-row="2" data-col="10" data-key="K3"></td><td class="grid-cell" data-row="2" data-col="11" data-key="L3"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="3">4<div class="row-resizer" data-resize-row="3"></div></th><td class="grid-cell" data-row="3" data-col="0" data-key="A4" style="text-align: left; color: rgb(241, 245, 249);">27/11/2026</td><td class="grid-cell" data-row="3" data-col="1" data-key="B4" style="text-align: center; color: rgb(241, 245, 249);">Food</td><td class="grid-cell" data-row="3" data-col="2" data-key="C4" style="text-align: center; color: rgb(241, 245, 249);">Lunch with team</td><td class="grid-cell" data-row="3" data-col="3" data-key="D4" style="text-align: center; color: rgb(241, 245, 249);">UPI</td><td class="grid-cell" data-row="3" data-col="4" data-key="E4" style="text-align: right; color: rgb(241, 245, 249);">₹620.00</td><td class="grid-cell" data-row="3" data-col="5" data-key="F4"></td><td class="grid-cell" data-row="3" data-col="6" data-key="G4"></td><td class="grid-cell" data-row="3" data-col="7" data-key="H4"></td><td class="grid-cell" data-row="3" data-col="8" data-key="I4"></td><td class="grid-cell" data-row="3" data-col="9" data-key="J4"></td><td class="grid-cell" data-row="3" data-col="10" data-key="K4"></td><td class="grid-cell" data-row="3" data-col="11" data-key="L4"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="4">5<div class="row-resizer" data-resize-row="4"></div></th><td class="grid-cell" data-row="4" data-col="0" data-key="A5" style="text-align: left; color: rgb(241, 245, 249);">28/11/2026</td><td class="grid-cell" data-row="4" data-col="1" data-key="B5" style="text-align: center; color: rgb(241, 245, 249);">Utilities</td><td class="grid-cell" data-row="4" data-col="2" data-key="C5" style="text-align: center; color: rgb(241, 245, 249);">Mobile recharge</td><td class="grid-cell" data-row="4" data-col="3" data-key="D5" style="text-align: center; color: rgb(241, 245, 249);">Card</td><td class="grid-cell" data-row="4" data-col="4" data-key="E5" style="text-align: right; color: rgb(241, 245, 249);">₹399.00</td><td class="grid-cell" data-row="4" data-col="5" data-key="F5"></td><td class="grid-cell" data-row="4" data-col="6" data-key="G5"></td><td class="grid-cell" data-row="4" data-col="7" data-key="H5"></td><td class="grid-cell" data-row="4" data-col="8" data-key="I5"></td><td class="grid-cell" data-row="4" data-col="9" data-key="J5"></td><td class="grid-cell" data-row="4" data-col="10" data-key="K5"></td><td class="grid-cell" data-row="4" data-col="11" data-key="L5"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="5">6<div class="row-resizer" data-resize-row="5"></div></th><td class="grid-cell" data-row="5" data-col="0" data-key="A6"></td><td class="grid-cell" data-row="5" data-col="1" data-key="B6"></td><td class="grid-cell" data-row="5" data-col="2" data-key="C6"></td><td class="grid-cell" data-row="5" data-col="3" data-key="D6" style="text-align: center; color: rgb(241, 245, 249);">TOTAL SPENT</td><td class="grid-cell" data-row="5" data-col="4" data-key="E6" style="text-align: right; color: rgb(241, 245, 249);">₹1,749.00</td><td class="grid-cell" data-row="5" data-col="5" data-key="F6"></td><td class="grid-cell" data-row="5" data-col="6" data-key="G6"></td><td class="grid-cell" data-row="5" data-col="7" data-key="H6"></td><td class="grid-cell" data-row="5" data-col="8" data-key="I6"></td><td class="grid-cell" data-row="5" data-col="9" data-key="J6"></td><td class="grid-cell" data-row="5" data-col="10" data-key="K6"></td><td class="grid-cell" data-row="5" data-col="11" data-key="L6"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="6">7<div class="row-resizer" data-resize-row="6"></div></th><td class="grid-cell" data-row="6" data-col="0" data-key="A7"></td><td class="grid-cell" data-row="6" data-col="1" data-key="B7"></td><td class="grid-cell" data-row="6" data-col="2" data-key="C7"></td><td class="grid-cell" data-row="6" data-col="3" data-key="D7" style="font-weight: 700; text-align: center; color: rgb(16, 185, 129); background-color: rgb(17, 28, 61);">AVERAGE EXPENSE</td><td class="grid-cell" data-row="6" data-col="4" data-key="E7" style="font-weight: 700; text-align: right; color: rgb(16, 185, 129); background-color: rgb(17, 28, 61);">₹437.25</td><td class="grid-cell" data-row="6" data-col="5" data-key="F7"></td><td class="grid-cell" data-row="6" data-col="6" data-key="G7"></td><td class="grid-cell" data-row="6" data-col="7" data-key="H7"></td><td class="grid-cell" data-row="6" data-col="8" data-key="I7"></td><td class="grid-cell" data-row="6" data-col="9" data-key="J7"></td><td class="grid-cell" data-row="6" data-col="10" data-key="K7"></td><td class="grid-cell" data-row="6" data-col="11" data-key="L7"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="7">8<div class="row-resizer" data-resize-row="7"></div></th><td class="grid-cell" data-row="7" data-col="0" data-key="A8"></td><td class="grid-cell" data-row="7" data-col="1" data-key="B8"></td><td class="grid-cell" data-row="7" data-col="2" data-key="C8"></td><td class="grid-cell" data-row="7" data-col="3" data-key="D8" style="font-weight: 700; text-align: center; color: rgb(16, 185, 129); background-color: rgb(17, 28, 61);">HIGHEST SINGLE</td><td class="grid-cell" data-row="7" data-col="4" data-key="E8" style="font-weight: 700; text-align: right; color: rgb(16, 185, 129); background-color: rgb(17, 28, 61);">₹620.00</td><td class="grid-cell" data-row="7" data-col="5" data-key="F8"></td><td class="grid-cell" data-row="7" data-col="6" data-key="G8"></td><td class="grid-cell" data-row="7" data-col="7" data-key="H8"></td><td class="grid-cell" data-row="7" data-col="8" data-key="I8"></td><td class="grid-cell" data-row="7" data-col="9" data-key="J8"></td><td class="grid-cell" data-row="7" data-col="10" data-key="K8"></td><td class="grid-cell" data-row="7" data-col="11" data-key="L8"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="8">9<div class="row-resizer" data-resize-row="8"></div></th><td class="grid-cell" data-row="8" data-col="0" data-key="A9"></td><td class="grid-cell" data-row="8" data-col="1" data-key="B9"></td><td class="grid-cell" data-row="8" data-col="2" data-key="C9"></td><td class="grid-cell" data-row="8" data-col="3" data-key="D9"></td><td class="grid-cell" data-row="8" data-col="4" data-key="E9"></td><td class="grid-cell" data-row="8" data-col="5" data-key="F9"></td><td class="grid-cell" data-row="8" data-col="6" data-key="G9"></td><td class="grid-cell" data-row="8" data-col="7" data-key="H9"></td><td class="grid-cell" data-row="8" data-col="8" data-key="I9"></td><td class="grid-cell" data-row="8" data-col="9" data-key="J9"></td><td class="grid-cell" data-row="8" data-col="10" data-key="K9"></td><td class="grid-cell" data-row="8" data-col="11" data-key="L9"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="9">10<div class="row-resizer" data-resize-row="9"></div></th><td class="grid-cell" data-row="9" data-col="0" data-key="A10"></td><td class="grid-cell" data-row="9" data-col="1" data-key="B10"></td><td class="grid-cell" data-row="9" data-col="2" data-key="C10"></td><td class="grid-cell" data-row="9" data-col="3" data-key="D10"></td><td class="grid-cell" data-row="9" data-col="4" data-key="E10"></td><td class="grid-cell" data-row="9" data-col="5" data-key="F10"></td><td class="grid-cell" data-row="9" data-col="6" data-key="G10"></td><td class="grid-cell" data-row="9" data-col="7" data-key="H10"></td><td class="grid-cell" data-row="9" data-col="8" data-key="I10"></td><td class="grid-cell" data-row="9" data-col="9" data-key="J10"></td><td class="grid-cell" data-row="9" data-col="10" data-key="K10"></td><td class="grid-cell" data-row="9" data-col="11" data-key="L10"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="10">11<div class="row-resizer" data-resize-row="10"></div></th><td class="grid-cell" data-row="10" data-col="0" data-key="A11"></td><td class="grid-cell" data-row="10" data-col="1" data-key="B11"></td><td class="grid-cell" data-row="10" data-col="2" data-key="C11"></td><td class="grid-cell" data-row="10" data-col="3" data-key="D11"></td><td class="grid-cell" data-row="10" data-col="4" data-key="E11"></td><td class="grid-cell" data-row="10" data-col="5" data-key="F11"></td><td class="grid-cell" data-row="10" data-col="6" data-key="G11"></td><td class="grid-cell" data-row="10" data-col="7" data-key="H11"></td><td class="grid-cell" data-row="10" data-col="8" data-key="I11"></td><td class="grid-cell" data-row="10" data-col="9" data-key="J11"></td><td class="grid-cell" data-row="10" data-col="10" data-key="K11"></td><td class="grid-cell" data-row="10" data-col="11" data-key="L11"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="11">12<div class="row-resizer" data-resize-row="11"></div></th><td class="grid-cell" data-row="11" data-col="0" data-key="A12"></td><td class="grid-cell" data-row="11" data-col="1" data-key="B12"></td><td class="grid-cell" data-row="11" data-col="2" data-key="C12"></td><td class="grid-cell" data-row="11" data-col="3" data-key="D12"></td><td class="grid-cell" data-row="11" data-col="4" data-key="E12"></td><td class="grid-cell" data-row="11" data-col="5" data-key="F12"></td><td class="grid-cell" data-row="11" data-col="6" data-key="G12"></td><td class="grid-cell" data-row="11" data-col="7" data-key="H12"></td><td class="grid-cell" data-row="11" data-col="8" data-key="I12"></td><td class="grid-cell" data-row="11" data-col="9" data-key="J12"></td><td class="grid-cell" data-row="11" data-col="10" data-key="K12"></td><td class="grid-cell" data-row="11" data-col="11" data-key="L12"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="12">13<div class="row-resizer" data-resize-row="12"></div></th><td class="grid-cell" data-row="12" data-col="0" data-key="A13"></td><td class="grid-cell" data-row="12" data-col="1" data-key="B13"></td><td class="grid-cell" data-row="12" data-col="2" data-key="C13"></td><td class="grid-cell" data-row="12" data-col="3" data-key="D13"></td><td class="grid-cell" data-row="12" data-col="4" data-key="E13"></td><td class="grid-cell" data-row="12" data-col="5" data-key="F13"></td><td class="grid-cell" data-row="12" data-col="6" data-key="G13"></td><td class="grid-cell" data-row="12" data-col="7" data-key="H13"></td><td class="grid-cell" data-row="12" data-col="8" data-key="I13"></td><td class="grid-cell" data-row="12" data-col="9" data-key="J13"></td><td class="grid-cell" data-row="12" data-col="10" data-key="K13"></td><td class="grid-cell" data-row="12" data-col="11" data-key="L13"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="13">14<div class="row-resizer" data-resize-row="13"></div></th><td class="grid-cell" data-row="13" data-col="0" data-key="A14"></td><td class="grid-cell" data-row="13" data-col="1" data-key="B14"></td><td class="grid-cell" data-row="13" data-col="2" data-key="C14"></td><td class="grid-cell" data-row="13" data-col="3" data-key="D14"></td><td class="grid-cell" data-row="13" data-col="4" data-key="E14"></td><td class="grid-cell" data-row="13" data-col="5" data-key="F14"></td><td class="grid-cell" data-row="13" data-col="6" data-key="G14"></td><td class="grid-cell" data-row="13" data-col="7" data-key="H14"></td><td class="grid-cell" data-row="13" data-col="8" data-key="I14"></td><td class="grid-cell" data-row="13" data-col="9" data-key="J14"></td><td class="grid-cell" data-row="13" data-col="10" data-key="K14"></td><td class="grid-cell" data-row="13" data-col="11" data-key="L14"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="14">15<div class="row-resizer" data-resize-row="14"></div></th><td class="grid-cell" data-row="14" data-col="0" data-key="A15"></td><td class="grid-cell" data-row="14" data-col="1" data-key="B15"></td><td class="grid-cell" data-row="14" data-col="2" data-key="C15"></td><td class="grid-cell" data-row="14" data-col="3" data-key="D15"></td><td class="grid-cell" data-row="14" data-col="4" data-key="E15"></td><td class="grid-cell" data-row="14" data-col="5" data-key="F15"></td><td class="grid-cell" data-row="14" data-col="6" data-key="G15"></td><td class="grid-cell" data-row="14" data-col="7" data-key="H15"></td><td class="grid-cell" data-row="14" data-col="8" data-key="I15"></td><td class="grid-cell" data-row="14" data-col="9" data-key="J15"></td><td class="grid-cell" data-row="14" data-col="10" data-key="K15"></td><td class="grid-cell" data-row="14" data-col="11" data-key="L15"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="15">16<div class="row-resizer" data-resize-row="15"></div></th><td class="grid-cell" data-row="15" data-col="0" data-key="A16"></td><td class="grid-cell" data-row="15" data-col="1" data-key="B16"></td><td class="grid-cell" data-row="15" data-col="2" data-key="C16"></td><td class="grid-cell" data-row="15" data-col="3" data-key="D16"></td><td class="grid-cell" data-row="15" data-col="4" data-key="E16"></td><td class="grid-cell" data-row="15" data-col="5" data-key="F16"></td><td class="grid-cell" data-row="15" data-col="6" data-key="G16"></td><td class="grid-cell" data-row="15" data-col="7" data-key="H16"></td><td class="grid-cell" data-row="15" data-col="8" data-key="I16"></td><td class="grid-cell" data-row="15" data-col="9" data-key="J16"></td><td class="grid-cell" data-row="15" data-col="10" data-key="K16"></td><td class="grid-cell" data-row="15" data-col="11" data-key="L16"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="16">17<div class="row-resizer" data-resize-row="16"></div></th><td class="grid-cell" data-row="16" data-col="0" data-key="A17"></td><td class="grid-cell" data-row="16" data-col="1" data-key="B17"></td><td class="grid-cell" data-row="16" data-col="2" data-key="C17"></td><td class="grid-cell" data-row="16" data-col="3" data-key="D17"></td><td class="grid-cell" data-row="16" data-col="4" data-key="E17"></td><td class="grid-cell" data-row="16" data-col="5" data-key="F17"></td><td class="grid-cell" data-row="16" data-col="6" data-key="G17"></td><td class="grid-cell" data-row="16" data-col="7" data-key="H17"></td><td class="grid-cell" data-row="16" data-col="8" data-key="I17"></td><td class="grid-cell" data-row="16" data-col="9" data-key="J17"></td><td class="grid-cell" data-row="16" data-col="10" data-key="K17"></td><td class="grid-cell" data-row="16" data-col="11" data-key="L17"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="17">18<div class="row-resizer" data-resize-row="17"></div></th><td class="grid-cell" data-row="17" data-col="0" data-key="A18"></td><td class="grid-cell" data-row="17" data-col="1" data-key="B18"></td><td class="grid-cell" data-row="17" data-col="2" data-key="C18"></td><td class="grid-cell" data-row="17" data-col="3" data-key="D18"></td><td class="grid-cell" data-row="17" data-col="4" data-key="E18"></td><td class="grid-cell" data-row="17" data-col="5" data-key="F18"></td><td class="grid-cell" data-row="17" data-col="6" data-key="G18"></td><td class="grid-cell" data-row="17" data-col="7" data-key="H18"></td><td class="grid-cell" data-row="17" data-col="8" data-key="I18"></td><td class="grid-cell" data-row="17" data-col="9" data-key="J18"></td><td class="grid-cell" data-row="17" data-col="10" data-key="K18"></td><td class="grid-cell" data-row="17" data-col="11" data-key="L18"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="18">19<div class="row-resizer" data-resize-row="18"></div></th><td class="grid-cell" data-row="18" data-col="0" data-key="A19"></td><td class="grid-cell" data-row="18" data-col="1" data-key="B19"></td><td class="grid-cell" data-row="18" data-col="2" data-key="C19"></td><td class="grid-cell" data-row="18" data-col="3" data-key="D19"></td><td class="grid-cell" data-row="18" data-col="4" data-key="E19"></td><td class="grid-cell" data-row="18" data-col="5" data-key="F19"></td><td class="grid-cell" data-row="18" data-col="6" data-key="G19"></td><td class="grid-cell" data-row="18" data-col="7" data-key="H19"></td><td class="grid-cell" data-row="18" data-col="8" data-key="I19"></td><td class="grid-cell" data-row="18" data-col="9" data-key="J19"></td><td class="grid-cell" data-row="18" data-col="10" data-key="K19"></td><td class="grid-cell" data-row="18" data-col="11" data-key="L19"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="19">20<div class="row-resizer" data-resize-row="19"></div></th><td class="grid-cell" data-row="19" data-col="0" data-key="A20"></td><td class="grid-cell" data-row="19" data-col="1" data-key="B20"></td><td class="grid-cell" data-row="19" data-col="2" data-key="C20"></td><td class="grid-cell" data-row="19" data-col="3" data-key="D20"></td><td class="grid-cell" data-row="19" data-col="4" data-key="E20"></td><td class="grid-cell" data-row="19" data-col="5" data-key="F20"></td><td class="grid-cell" data-row="19" data-col="6" data-key="G20"></td><td class="grid-cell" data-row="19" data-col="7" data-key="H20"></td><td class="grid-cell" data-row="19" data-col="8" data-key="I20"></td><td class="grid-cell" data-row="19" data-col="9" data-key="J20"></td><td class="grid-cell" data-row="19" data-col="10" data-key="K20"></td><td class="grid-cell" data-row="19" data-col="11" data-key="L20"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="20">21<div class="row-resizer" data-resize-row="20"></div></th><td class="grid-cell" data-row="20" data-col="0" data-key="A21"></td><td class="grid-cell" data-row="20" data-col="1" data-key="B21"></td><td class="grid-cell" data-row="20" data-col="2" data-key="C21"></td><td class="grid-cell" data-row="20" data-col="3" data-key="D21"></td><td class="grid-cell" data-row="20" data-col="4" data-key="E21"></td><td class="grid-cell" data-row="20" data-col="5" data-key="F21"></td><td class="grid-cell" data-row="20" data-col="6" data-key="G21"></td><td class="grid-cell" data-row="20" data-col="7" data-key="H21"></td><td class="grid-cell" data-row="20" data-col="8" data-key="I21"></td><td class="grid-cell" data-row="20" data-col="9" data-key="J21"></td><td class="grid-cell" data-row="20" data-col="10" data-key="K21"></td><td class="grid-cell" data-row="20" data-col="11" data-key="L21"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="21">22<div class="row-resizer" data-resize-row="21"></div></th><td class="grid-cell" data-row="21" data-col="0" data-key="A22"></td><td class="grid-cell" data-row="21" data-col="1" data-key="B22"></td><td class="grid-cell" data-row="21" data-col="2" data-key="C22"></td><td class="grid-cell" data-row="21" data-col="3" data-key="D22"></td><td class="grid-cell" data-row="21" data-col="4" data-key="E22"></td><td class="grid-cell" data-row="21" data-col="5" data-key="F22"></td><td class="grid-cell" data-row="21" data-col="6" data-key="G22"></td><td class="grid-cell" data-row="21" data-col="7" data-key="H22"></td><td class="grid-cell" data-row="21" data-col="8" data-key="I22"></td><td class="grid-cell" data-row="21" data-col="9" data-key="J22"></td><td class="grid-cell" data-row="21" data-col="10" data-key="K22"></td><td class="grid-cell" data-row="21" data-col="11" data-key="L22"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="22">23<div class="row-resizer" data-resize-row="22"></div></th><td class="grid-cell" data-row="22" data-col="0" data-key="A23"></td><td class="grid-cell" data-row="22" data-col="1" data-key="B23"></td><td class="grid-cell" data-row="22" data-col="2" data-key="C23"></td><td class="grid-cell" data-row="22" data-col="3" data-key="D23"></td><td class="grid-cell" data-row="22" data-col="4" data-key="E23"></td><td class="grid-cell" data-row="22" data-col="5" data-key="F23"></td><td class="grid-cell" data-row="22" data-col="6" data-key="G23"></td><td class="grid-cell" data-row="22" data-col="7" data-key="H23"></td><td class="grid-cell" data-row="22" data-col="8" data-key="I23"></td><td class="grid-cell" data-row="22" data-col="9" data-key="J23"></td><td class="grid-cell" data-row="22" data-col="10" data-key="K23"></td><td class="grid-cell" data-row="22" data-col="11" data-key="L23"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="23">24<div class="row-resizer" data-resize-row="23"></div></th><td class="grid-cell" data-row="23" data-col="0" data-key="A24"></td><td class="grid-cell" data-row="23" data-col="1" data-key="B24"></td><td class="grid-cell" data-row="23" data-col="2" data-key="C24"></td><td class="grid-cell" data-row="23" data-col="3" data-key="D24"></td><td class="grid-cell" data-row="23" data-col="4" data-key="E24"></td><td class="grid-cell" data-row="23" data-col="5" data-key="F24"></td><td class="grid-cell" data-row="23" data-col="6" data-key="G24"></td><td class="grid-cell" data-row="23" data-col="7" data-key="H24"></td><td class="grid-cell" data-row="23" data-col="8" data-key="I24"></td><td class="grid-cell" data-row="23" data-col="9" data-key="J24"></td><td class="grid-cell" data-row="23" data-col="10" data-key="K24"></td><td class="grid-cell" data-row="23" data-col="11" data-key="L24"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="24">25<div class="row-resizer" data-resize-row="24"></div></th><td class="grid-cell" data-row="24" data-col="0" data-key="A25"></td><td class="grid-cell" data-row="24" data-col="1" data-key="B25"></td><td class="grid-cell" data-row="24" data-col="2" data-key="C25"></td><td class="grid-cell" data-row="24" data-col="3" data-key="D25"></td><td class="grid-cell" data-row="24" data-col="4" data-key="E25"></td><td class="grid-cell" data-row="24" data-col="5" data-key="F25"></td><td class="grid-cell" data-row="24" data-col="6" data-key="G25"></td><td class="grid-cell" data-row="24" data-col="7" data-key="H25"></td><td class="grid-cell" data-row="24" data-col="8" data-key="I25"></td><td class="grid-cell" data-row="24" data-col="9" data-key="J25"></td><td class="grid-cell" data-row="24" data-col="10" data-key="K25"></td><td class="grid-cell" data-row="24" data-col="11" data-key="L25"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="25">26<div class="row-resizer" data-resize-row="25"></div></th><td class="grid-cell" data-row="25" data-col="0" data-key="A26"></td><td class="grid-cell" data-row="25" data-col="1" data-key="B26"></td><td class="grid-cell" data-row="25" data-col="2" data-key="C26"></td><td class="grid-cell" data-row="25" data-col="3" data-key="D26"></td><td class="grid-cell" data-row="25" data-col="4" data-key="E26"></td><td class="grid-cell" data-row="25" data-col="5" data-key="F26"></td><td class="grid-cell" data-row="25" data-col="6" data-key="G26"></td><td class="grid-cell" data-row="25" data-col="7" data-key="H26"></td><td class="grid-cell" data-row="25" data-col="8" data-key="I26"></td><td class="grid-cell" data-row="25" data-col="9" data-key="J26"></td><td class="grid-cell" data-row="25" data-col="10" data-key="K26"></td><td class="grid-cell" data-row="25" data-col="11" data-key="L26"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="26">27<div class="row-resizer" data-resize-row="26"></div></th><td class="grid-cell" data-row="26" data-col="0" data-key="A27"></td><td class="grid-cell" data-row="26" data-col="1" data-key="B27"></td><td class="grid-cell" data-row="26" data-col="2" data-key="C27"></td><td class="grid-cell" data-row="26" data-col="3" data-key="D27"></td><td class="grid-cell" data-row="26" data-col="4" data-key="E27"></td><td class="grid-cell" data-row="26" data-col="5" data-key="F27"></td><td class="grid-cell" data-row="26" data-col="6" data-key="G27"></td><td class="grid-cell" data-row="26" data-col="7" data-key="H27"></td><td class="grid-cell" data-row="26" data-col="8" data-key="I27"></td><td class="grid-cell" data-row="26" data-col="9" data-key="J27"></td><td class="grid-cell" data-row="26" data-col="10" data-key="K27"></td><td class="grid-cell" data-row="26" data-col="11" data-key="L27"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="27">28<div class="row-resizer" data-resize-row="27"></div></th><td class="grid-cell" data-row="27" data-col="0" data-key="A28"></td><td class="grid-cell" data-row="27" data-col="1" data-key="B28"></td><td class="grid-cell" data-row="27" data-col="2" data-key="C28"></td><td class="grid-cell" data-row="27" data-col="3" data-key="D28"></td><td class="grid-cell" data-row="27" data-col="4" data-key="E28"></td><td class="grid-cell" data-row="27" data-col="5" data-key="F28"></td><td class="grid-cell" data-row="27" data-col="6" data-key="G28"></td><td class="grid-cell" data-row="27" data-col="7" data-key="H28"></td><td class="grid-cell" data-row="27" data-col="8" data-key="I28"></td><td class="grid-cell" data-row="27" data-col="9" data-key="J28"></td><td class="grid-cell" data-row="27" data-col="10" data-key="K28"></td><td class="grid-cell" data-row="27" data-col="11" data-key="L28"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="28">29<div class="row-resizer" data-resize-row="28"></div></th><td class="grid-cell" data-row="28" data-col="0" data-key="A29"></td><td class="grid-cell" data-row="28" data-col="1" data-key="B29"></td><td class="grid-cell" data-row="28" data-col="2" data-key="C29"></td><td class="grid-cell" data-row="28" data-col="3" data-key="D29"></td><td class="grid-cell" data-row="28" data-col="4" data-key="E29"></td><td class="grid-cell" data-row="28" data-col="5" data-key="F29"></td><td class="grid-cell" data-row="28" data-col="6" data-key="G29"></td><td class="grid-cell" data-row="28" data-col="7" data-key="H29"></td><td class="grid-cell" data-row="28" data-col="8" data-key="I29"></td><td class="grid-cell" data-row="28" data-col="9" data-key="J29"></td><td class="grid-cell" data-row="28" data-col="10" data-key="K29"></td><td class="grid-cell" data-row="28" data-col="11" data-key="L29"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="29">30<div class="row-resizer" data-resize-row="29"></div></th><td class="grid-cell" data-row="29" data-col="0" data-key="A30"></td><td class="grid-cell" data-row="29" data-col="1" data-key="B30"></td><td class="grid-cell" data-row="29" data-col="2" data-key="C30"></td><td class="grid-cell" data-row="29" data-col="3" data-key="D30"></td><td class="grid-cell" data-row="29" data-col="4" data-key="E30"></td><td class="grid-cell" data-row="29" data-col="5" data-key="F30"></td><td class="grid-cell" data-row="29" data-col="6" data-key="G30"></td><td class="grid-cell" data-row="29" data-col="7" data-key="H30"></td><td class="grid-cell" data-row="29" data-col="8" data-key="I30"></td><td class="grid-cell" data-row="29" data-col="9" data-key="J30"></td><td class="grid-cell" data-row="29" data-col="10" data-key="K30"></td><td class="grid-cell" data-row="29" data-col="11" data-key="L30"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="30">31<div class="row-resizer" data-resize-row="30"></div></th><td class="grid-cell" data-row="30" data-col="0" data-key="A31"></td><td class="grid-cell" data-row="30" data-col="1" data-key="B31"></td><td class="grid-cell" data-row="30" data-col="2" data-key="C31"></td><td class="grid-cell" data-row="30" data-col="3" data-key="D31"></td><td class="grid-cell" data-row="30" data-col="4" data-key="E31"></td><td class="grid-cell" data-row="30" data-col="5" data-key="F31"></td><td class="grid-cell" data-row="30" data-col="6" data-key="G31"></td><td class="grid-cell" data-row="30" data-col="7" data-key="H31"></td><td class="grid-cell" data-row="30" data-col="8" data-key="I31"></td><td class="grid-cell" data-row="30" data-col="9" data-key="J31"></td><td class="grid-cell" data-row="30" data-col="10" data-key="K31"></td><td class="grid-cell" data-row="30" data-col="11" data-key="L31"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="31">32<div class="row-resizer" data-resize-row="31"></div></th><td class="grid-cell" data-row="31" data-col="0" data-key="A32"></td><td class="grid-cell" data-row="31" data-col="1" data-key="B32"></td><td class="grid-cell" data-row="31" data-col="2" data-key="C32"></td><td class="grid-cell" data-row="31" data-col="3" data-key="D32"></td><td class="grid-cell" data-row="31" data-col="4" data-key="E32"></td><td class="grid-cell" data-row="31" data-col="5" data-key="F32"></td><td class="grid-cell" data-row="31" data-col="6" data-key="G32"></td><td class="grid-cell" data-row="31" data-col="7" data-key="H32"></td><td class="grid-cell" data-row="31" data-col="8" data-key="I32"></td><td class="grid-cell" data-row="31" data-col="9" data-key="J32"></td><td class="grid-cell" data-row="31" data-col="10" data-key="K32"></td><td class="grid-cell" data-row="31" data-col="11" data-key="L32"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="32">33<div class="row-resizer" data-resize-row="32"></div></th><td class="grid-cell" data-row="32" data-col="0" data-key="A33"></td><td class="grid-cell" data-row="32" data-col="1" data-key="B33"></td><td class="grid-cell" data-row="32" data-col="2" data-key="C33"></td><td class="grid-cell" data-row="32" data-col="3" data-key="D33"></td><td class="grid-cell" data-row="32" data-col="4" data-key="E33"></td><td class="grid-cell" data-row="32" data-col="5" data-key="F33"></td><td class="grid-cell" data-row="32" data-col="6" data-key="G33"></td><td class="grid-cell" data-row="32" data-col="7" data-key="H33"></td><td class="grid-cell" data-row="32" data-col="8" data-key="I33"></td><td class="grid-cell" data-row="32" data-col="9" data-key="J33"></td><td class="grid-cell" data-row="32" data-col="10" data-key="K33"></td><td class="grid-cell" data-row="32" data-col="11" data-key="L33"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="33">34<div class="row-resizer" data-resize-row="33"></div></th><td class="grid-cell" data-row="33" data-col="0" data-key="A34"></td><td class="grid-cell" data-row="33" data-col="1" data-key="B34"></td><td class="grid-cell" data-row="33" data-col="2" data-key="C34"></td><td class="grid-cell" data-row="33" data-col="3" data-key="D34"></td><td class="grid-cell" data-row="33" data-col="4" data-key="E34"></td><td class="grid-cell" data-row="33" data-col="5" data-key="F34"></td><td class="grid-cell" data-row="33" data-col="6" data-key="G34"></td><td class="grid-cell" data-row="33" data-col="7" data-key="H34"></td><td class="grid-cell" data-row="33" data-col="8" data-key="I34"></td><td class="grid-cell" data-row="33" data-col="9" data-key="J34"></td><td class="grid-cell" data-row="33" data-col="10" data-key="K34"></td><td class="grid-cell" data-row="33" data-col="11" data-key="L34"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="34">35<div class="row-resizer" data-resize-row="34"></div></th><td class="grid-cell" data-row="34" data-col="0" data-key="A35"></td><td class="grid-cell" data-row="34" data-col="1" data-key="B35"></td><td class="grid-cell" data-row="34" data-col="2" data-key="C35"></td><td class="grid-cell" data-row="34" data-col="3" data-key="D35"></td><td class="grid-cell" data-row="34" data-col="4" data-key="E35"></td><td class="grid-cell" data-row="34" data-col="5" data-key="F35"></td><td class="grid-cell" data-row="34" data-col="6" data-key="G35"></td><td class="grid-cell" data-row="34" data-col="7" data-key="H35"></td><td class="grid-cell" data-row="34" data-col="8" data-key="I35"></td><td class="grid-cell" data-row="34" data-col="9" data-key="J35"></td><td class="grid-cell" data-row="34" data-col="10" data-key="K35"></td><td class="grid-cell" data-row="34" data-col="11" data-key="L35"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="35">36<div class="row-resizer" data-resize-row="35"></div></th><td class="grid-cell" data-row="35" data-col="0" data-key="A36"></td><td class="grid-cell" data-row="35" data-col="1" data-key="B36"></td><td class="grid-cell" data-row="35" data-col="2" data-key="C36"></td><td class="grid-cell" data-row="35" data-col="3" data-key="D36"></td><td class="grid-cell" data-row="35" data-col="4" data-key="E36"></td><td class="grid-cell" data-row="35" data-col="5" data-key="F36"></td><td class="grid-cell" data-row="35" data-col="6" data-key="G36"></td><td class="grid-cell" data-row="35" data-col="7" data-key="H36"></td><td class="grid-cell" data-row="35" data-col="8" data-key="I36"></td><td class="grid-cell" data-row="35" data-col="9" data-key="J36"></td><td class="grid-cell" data-row="35" data-col="10" data-key="K36"></td><td class="grid-cell" data-row="35" data-col="11" data-key="L36"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="36">37<div class="row-resizer" data-resize-row="36"></div></th><td class="grid-cell" data-row="36" data-col="0" data-key="A37"></td><td class="grid-cell" data-row="36" data-col="1" data-key="B37"></td><td class="grid-cell" data-row="36" data-col="2" data-key="C37"></td><td class="grid-cell" data-row="36" data-col="3" data-key="D37"></td><td class="grid-cell" data-row="36" data-col="4" data-key="E37"></td><td class="grid-cell" data-row="36" data-col="5" data-key="F37"></td><td class="grid-cell" data-row="36" data-col="6" data-key="G37"></td><td class="grid-cell" data-row="36" data-col="7" data-key="H37"></td><td class="grid-cell" data-row="36" data-col="8" data-key="I37"></td><td class="grid-cell" data-row="36" data-col="9" data-key="J37"></td><td class="grid-cell" data-row="36" data-col="10" data-key="K37"></td><td class="grid-cell" data-row="36" data-col="11" data-key="L37"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="37">38<div class="row-resizer" data-resize-row="37"></div></th><td class="grid-cell" data-row="37" data-col="0" data-key="A38"></td><td class="grid-cell" data-row="37" data-col="1" data-key="B38"></td><td class="grid-cell" data-row="37" data-col="2" data-key="C38"></td><td class="grid-cell" data-row="37" data-col="3" data-key="D38"></td><td class="grid-cell" data-row="37" data-col="4" data-key="E38"></td><td class="grid-cell" data-row="37" data-col="5" data-key="F38"></td><td class="grid-cell" data-row="37" data-col="6" data-key="G38"></td><td class="grid-cell" data-row="37" data-col="7" data-key="H38"></td><td class="grid-cell" data-row="37" data-col="8" data-key="I38"></td><td class="grid-cell" data-row="37" data-col="9" data-key="J38"></td><td class="grid-cell" data-row="37" data-col="10" data-key="K38"></td><td class="grid-cell" data-row="37" data-col="11" data-key="L38"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="38">39<div class="row-resizer" data-resize-row="38"></div></th><td class="grid-cell" data-row="38" data-col="0" data-key="A39"></td><td class="grid-cell" data-row="38" data-col="1" data-key="B39"></td><td class="grid-cell" data-row="38" data-col="2" data-key="C39"></td><td class="grid-cell" data-row="38" data-col="3" data-key="D39"></td><td class="grid-cell" data-row="38" data-col="4" data-key="E39"></td><td class="grid-cell" data-row="38" data-col="5" data-key="F39"></td><td class="grid-cell" data-row="38" data-col="6" data-key="G39"></td><td class="grid-cell" data-row="38" data-col="7" data-key="H39"></td><td class="grid-cell" data-row="38" data-col="8" data-key="I39"></td><td class="grid-cell" data-row="38" data-col="9" data-key="J39"></td><td class="grid-cell" data-row="38" data-col="10" data-key="K39"></td><td class="grid-cell" data-row="38" data-col="11" data-key="L39"></td></tr><tr style="height: 32px;"><th class="row-header" data-row="39">40<div class="row-resizer" data-resize-row="39"></div></th><td class="grid-cell" data-row="39" data-col="0" data-key="A40"></td><td class="grid-cell" data-row="39" data-col="1" data-key="B40"></td><td class="grid-cell" data-row="39" data-col="2" data-key="C40"></td><td class="grid-cell" data-row="39" data-col="3" data-key="D40"></td><td class="grid-cell" data-row="39" data-col="4" data-key="E40"></td><td class="grid-cell" data-row="39" data-col="5" data-key="F40"></td><td class="grid-cell" data-row="39" data-col="6" data-key="G40"></td><td class="grid-cell" data-row="39" data-col="7" data-key="H40"></td><td class="grid-cell" data-row="39" data-col="8" data-key="I40"></td><td class="grid-cell" data-row="39" data-col="9" data-key="J40"></td><td class="grid-cell" data-row="39" data-col="10" data-key="K40"></td><td class="grid-cell" data-row="39" data-col="11" data-key="L40"></td></tr></tbody>
+      </table>
+    </div>
+
+    <!-- BOTTOM SHEET TABS & LIVE STATS -->
+    <footer class="bottom-bar">
+      <button class="tool-btn" id="btn-add-sheet" title="Add New Sheet" style="color:var(--accent-green); font-weight:700;">＋</button>
+      <div class="sheet-tabs-scroll" id="sheet-tabs-container"><button class="sheet-tab active"><span>Daily Expenses</span> <span style="font-size:10px;">▾</span></button></div>
+      <div class="quick-stats" id="selection-stats" title="Live Selection Calculation">
+          <span>SUM: 0</span>
+          <span>AVG: 0</span>
+        </div>
+    </footer>
+  </div>
+
+  <!-- TOAST CONTAINER -->
+  <div id="toast-container"></div>
+
+  <!-- ========================================================================
+       MODALS
+       ======================================================================== -->
+
+  <!-- 1. WORKBOOK MANAGER MODAL -->
+  <div class="modal-backdrop" id="modal-workbook">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>📁 Workbook Manager</h3>
+        <button class="tool-btn" data-close-modal="modal-workbook">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Create New Blank Workbook</label>
+          <div style="display:flex; gap:8px;">
+            <input type="text" class="form-input" id="input-new-wb-name" placeholder="e.g. Shop Accounts 2026" style="flex:1;">
+            <button class="btn btn-green" id="btn-create-wb">Create</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Rename Current Workbook</label>
+          <div style="display:flex; gap:8px;">
+            <input type="text" class="form-input" id="input-rename-wb" style="flex:1;">
+            <button class="btn" id="btn-rename-wb">Rename</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Danger Zone</label>
+          <button class="btn btn-danger" id="btn-delete-wb">🗑️ Delete Current Workbook</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. SHEET OPTIONS MODAL (Long-press or click active tab) -->
+  <div class="modal-backdrop" id="modal-sheet-options">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>📄 Sheet Options</h3>
+        <button class="tool-btn" data-close-modal="modal-sheet-options">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Sheet Name</label>
+          <div style="display:flex; gap:8px;">
+            <input type="text" class="form-input" id="input-rename-sheet" style="flex:1;">
+            <button class="btn btn-gold" id="btn-save-sheet-name">Save</button>
+          </div>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn" id="btn-duplicate-sheet" style="flex:1;">📑 Duplicate Sheet</button>
+          <button class="btn btn-danger" id="btn-delete-sheet" style="flex:1;">🗑️ Delete Sheet</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. TEMPLATES MODAL -->
+  <div class="modal-backdrop" id="modal-templates">
+    <div class="modal-card" style="max-width:560px;">
+      <div class="modal-header">
+        <h3>📋 Ready-Made Templates</h3>
+        <button class="tool-btn" data-close-modal="modal-templates">✕</button>
+      </div>
+      <div class="modal-body">
+        <p style="margin:0; font-size:12px; color:var(--text-secondary);">
+          Tap any template below to create a new pre-formatted sheet with working formulas in your current workbook:
+        </p>
+        <div class="template-grid" id="template-list-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. FIND & REPLACE MODAL -->
+  <div class="modal-backdrop" id="modal-find">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>🔍 Find &amp; Replace</h3>
+        <button class="tool-btn" data-close-modal="modal-find">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Find Text or Number</label>
+          <input type="text" class="form-input" id="input-find-text" placeholder="Search in current sheet...">
+        </div>
+        <div class="form-group">
+          <label>Replace With</label>
+          <input type="text" class="form-input" id="input-replace-text" placeholder="Replacement text...">
+        </div>
+        <div style="display:flex; gap:8px; justify-content:flex-end;">
+          <button class="btn" id="btn-find-next">Find Next</button>
+          <button class="btn btn-gold" id="btn-replace-all">Replace All</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. BACKUP, EXPORT & PWA FILES MODAL -->
+  <div class="modal-backdrop open" id="modal-backup">
+    <div class="modal-card" style="max-width:540px;">
+      <div class="modal-header">
+        <h3>💾 Backup, Export &amp; GitHub PWA</h3>
+        <button class="tool-btn" data-close-modal="modal-backup">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="warning-banner">
+          ⚠️ <strong>Important Data Notice:</strong> Your spreadsheets are stored locally inside your browser's IndexedDB for offline privacy. Clearing Chrome site data, clearing browser cache, or uninstalling the PWA will erase local data. Always download a <strong>JSON Backup</strong> regularly!
+        </div>
+
+        <div class="form-group">
+          <label>1. Spreadsheet Export &amp; Restore</label>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+            <button class="btn btn-green" id="btn-export-json">⬇️ Export JSON Backup</button>
+            <button class="btn" id="btn-export-csv">📊 Export Sheet as CSV</button>
+          </div>
+          <div style="margin-top:6px;">
+            <label class="btn" style="width:100%; cursor:pointer;">
+              ⬆️ Restore from JSON Backup File
+              <input type="file" id="input-import-json" accept=".json,application/json" style="display:none;">
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group" style="border-top:1px solid var(--border-navy); padding-top:12px;">
+          <label>2. Download Separate GitHub Pages PWA Files (7 Files)</label>
+          <p style="margin:0; font-size:11px; color:var(--text-secondary);">
+            Need the individual split files (<code>index.html</code>, <code>style.css</code>, <code>app.js</code>, <code>manifest.json</code>, <code>sw.js</code>, <code>icon-192.png</code>, <code>icon-512.png</code>) to upload to GitHub? Download all 7 clean files below:
+          </p>
+          <button class="btn btn-gold" id="btn-download-github-bundle" style="margin-top:4px;">
+            📦 Download All 7 GitHub Pages Files
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. PWA INSTALL INSTRUCTIONS MODAL -->
+  <div class="modal-backdrop" id="modal-install-help">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>📲 Install Shankar Sheets App</h3>
+        <button class="tool-btn" data-close-modal="modal-install-help">✕</button>
+      </div>
+      <div class="modal-body" id="install-help-body">
+        <!-- Populated dynamically based on standalone state / browser -->
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-gold" data-close-modal="modal-install-help">Got It</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. FORMULA REFERENCE MODAL -->
+  <div class="modal-backdrop" id="modal-formulas">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>fx Supported Formulas</h3>
+        <button class="tool-btn" data-close-modal="modal-formulas">✕</button>
+      </div>
+      <div class="modal-body" style="font-size:12px; line-height:1.6;">
+        <p style="margin:0; color:var(--text-secondary);">Tap any formula to insert it into the active cell:</p>
+        <div id="formula-list-container" style="display:flex; flex-direction:column; gap:6px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       APPLICATION LOGIC (INDEXEDDB + FORMULA ENGINE + PWA + TEMPLATES)
+       ======================================================================== -->
+  <script src="./app.js"></script>
+
+</body></html>
